@@ -1,2 +1,2 @@
-# The UI file is bigger than the Python code; count the app as Python
-*.html linguist-detectable=false
+# The UI file is bigger than the Python code; leave it out of the language count so the app shows as Python
+ui.html linguist-vendored
